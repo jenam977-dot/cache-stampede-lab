@@ -1,0 +1,11 @@
+{
+  "requests_per_second": 3000,
+  "hot_keys": 50,
+  "ttl_seconds": 60,
+  "recompute_ms": 400,
+  "origin_capacity_rps": 500,
+  "instances": 10,
+  "coalescing": "none",
+  "synchronized_expiry": true,
+  "origin_error_rate": 0.02
+}

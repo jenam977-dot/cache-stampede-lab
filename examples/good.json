@@ -1,0 +1,16 @@
+{
+  "requests_per_second": 3000,
+  "hot_keys": 50,
+  "ttl_seconds": 60,
+  "recompute_ms": 400,
+  "origin_capacity_rps": 500,
+  "instances": 10,
+  "coalescing": "shared",
+  "stale_while_revalidate_seconds": 60,
+  "ttl_jitter_pct": 20,
+  "early_refresh": true,
+  "serve_stale_on_error": true,
+  "negative_cache_seconds": 5,
+  "lock_timeout_ms": 2000,
+  "origin_error_rate": 0.02
+}

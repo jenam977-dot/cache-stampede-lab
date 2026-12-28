@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "cache-stampede-lab"
+version = "0.1.0"
+description = "Will one hot key expiring take your origin down? Offline simulation of cache stampedes, request coalescing, stale-while-revalidate and TTL jitter. Deterministic, zero dependencies."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Manas Jena" }]
+keywords = ["cache","stampede","thundering-herd","redis","cdn","sre","cli"]
+classifiers = ["License :: OSI Approved :: MIT License","Programming Language :: Python :: 3"]
+[project.scripts]
+cache-stampede = "cache_stampede_lab.cli:main"
+[project.urls]
+Homepage = "https://github.com/jenam977-dot/cache-stampede-lab"
+[tool.setuptools.packages.find]
+where = ["src"]
